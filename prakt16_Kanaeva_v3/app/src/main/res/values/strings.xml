@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">prakt16_Kanaeva_v3</string>
+    <string name="pin_title">ПИН-код</string>
+    <string name="enter_pin">Введите ПИН</string>
+    <string name="confirm">Подтвердить</string>
+    <string name="create_pin">Придумайте 4-значный ПИН-код</string>
+    <string name="enter_saved_pin">Введите сохраненный ПИН-код</string>
+    <string name="welcome">Доступ разрешен!</string>
+    <string name="secret_info">Вы находитесь в защищенном разделе приложения.</string>
+    <string name="logout">Выйти</string>
+</resources>
